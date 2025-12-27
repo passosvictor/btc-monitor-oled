@@ -1,0 +1,743 @@
+arted on CPU0[0m
+[0;32mI (617) main_task: Cal�ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:7172
+load:0x40078000,len:15540
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3904
+entry 0x40080640
+[0;32mI (30) boot: ESP-IDF v5.2.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Dec 26 2025 21:41:54[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (34) boot: chip revision: v1.0[0m
+[0;32mI (38) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (43) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (47) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (52) boot: Enabling RNG early entropy source...[0m
+[0;32mI (57) boot: Partition Table:[0m
+[0;32mI (61) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (68) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (76) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (83) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (91) boot: End of partition table[0m
+[0;32mI (95) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=3a36ch (238444) map[0m
+[0;32mI (185) esp_image: segment 1: paddr=0004a394 vaddr=3ffb0000 size=03c7ch ( 15484) load[0m
+[0;32mI (191) esp_image: segment 2: paddr=0004e018 vaddr=40080000 size=02000h (  8192) load[0m
+[0;32mI (194) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a106ch (659564) map[0m
+[0;32mI (425) esp_image: segment 4: paddr=000f1094 vaddr=40082000 size=15a38h ( 88632) load[0m
+[0;32mI (472) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (472) boot: Disabling RNG early entropy source...[0m
+[0;32mI (484) cpu_start: Multicore app[0m
+[0;32mI (492) cpu_start: Pro cpu start user code[0m
+[0;32mI (492) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (492) cpu_start: Application information:[0m
+[0;32mI (495) cpu_start: Project name:     oled-btc.[0m
+[0;32mI (501) cpu_start: App version:      1[0m
+[0;32mI (505) cpu_start: Compile time:     Dec 26 2025 21:40:29[0m
+[0;32mI (511) cpu_start: ELF file SHA256:  84b28d61d...[0m
+[0;32mI (516) cpu_start: ESP-IDF:          v5.2.1[0m
+[0;32mI (521) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (526) cpu_start: Max chip rev:     v3.99 [0m
+[0;32mI (531) cpu_start: Chip rev:         v1.0[0m
+[0;32mI (536) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (543) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (549) heap_init: At 3FFB89E8 len 00027618 (157 KiB): DRAM[0m
+[0;32mI (555) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (561) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (568) heap_init: At 40097A38 len 000085C8 (33 KiB): IRAM[0m
+[0;32mI (576) spi_flash: detected chip: generic[0m
+[0;32mI (579) spi_flash: flash io: dio[0m
+[0;33mW (583) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (596) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (607) main_task: Started on CPU0[0m
+[0;32mI (617) main_task: Calling app_main()[0m
+[0;32mI (617) SSD1306: Inicializando display SSD1306[0m
+[0;32mI (917) SSD1306: Display inicializado[0m
+[0;32mI (947) btc_wifi_heartbeat: Inicializando Wi-Fi STA...[0m
+[0;32mI (967) wifi:wifi driver task: 3ffc0a54, prio:23, stack:6656, core=0[0m
+[0;32mI (977) wifi:wifi firmware version: a9f5b59[0m
+[0;32mI (977) wifi:wifi certification version: v7.0[0m
+[0;32mI (987) wifi:config NVS flash: enabled[0m
+[0;32mI (987) wifi:config nano formating: disabled[0m
+[0;32mI (987) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (987) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (997) wifi:Init management short buffer num: 32[0m
+[0;32mI (997) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (1007) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (1007) wifi:Init static rx buffer num: 10[0m
+[0;32mI (1007) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (1017) wifi_init: rx ba win: 6[0m
+[0;32mI (1017) wifi_init: tcpip mbox: 32[0m
+[0;32mI (1027) wifi_init: udp mbox: 6[0m
+[0;32mI (1027) wifi_init: tcp mbox: 6[0m
+[0;32mI (1027) wifi_init: tcp tx win: 5760[0m
+[0;32mI (1037) wifi_init: tcp rx win: 5760[0m
+[0;32mI (1037) wifi_init: tcp mss: 1440[0m
+[0;32mI (1047) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (1047) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (1057) phy_init: phy_version 4791,2c4672b,Dec 20 2023,16:06:06[0m
+[0;32mI (1137) wifi:mode : sta (80:7d:3a:d5:3c:b0)[0m
+[0;32mI (1137) wifi:enable tsf[0m
+[0;32mI (1147) btc_wifi_heartbeat: wifi_init_sta finalizado, aguardando conexão...[0m
+[0;32mI (1147) btc_wifi_heartbeat: Wi-Fi start: tentando conectar...[0m
+[0;32mI (1167) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1[0m
+[0;32mI (1167) wifi:state: init -> auth (b0)[0m
+[0;32mI (1167) wifi:state: auth -> assoc (0)[0m
+[0;32mI (1177) wifi:state: assoc -> run (10)[0m
+[0;32mI (1187) wifi:<ba-add>idx:0 (ifx:0, 58:ae:f1:63:1f:78), tid:0, ssn:0, winSize:64[0m
+[0;32mI (1207) wifi:connected with BEATRIZ, aid = 1, channel 11, BW20, bssid = 58:ae:f1:63:1f:78[0m
+[0;32mI (1207) wifi:security: WPA2-PSK, phy: bgn, rssi: -66[0m
+[0;32mI (1207) wifi:pm start, type: 1[0m
+
+[0;32mI (1207) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1277) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2217) esp_netif_handlers: sta ip: 192.168.1.112, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (2217) btc_wifi_heartbeat: Conectado! IP obtido: 192.168.1.112[0m
+[0;32mI (2217) btc_wifi_heartbeat: Wi-Fi conectado ao SSID:BEATRIZ[0m
+[0;32mI (2267) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (2267) btc_wifi_heartbeat: Heartbeat task iniciada no GPIO 2[0m
+[0;32mI (2277) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2897) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (3647) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (3647) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87602}}[0m
+[0;32mI (3647) btc_wifi_heartbeat: Preço BTC/USD = 87602.00[0m
+[0;32mI (23697) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (24297) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (25057) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (25057) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87602}}[0m
+[0;32mI (25067) btc_wifi_heartbeat: Preço BTC/USD = 87602.00[0m
+[0;32mI (45117) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (45737) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (46517) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (46517) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87602}}[0m
+[0;32mI (46517) btc_wifi_heartbeat: Preço BTC/USD = 87602.00[0m
+[0;32mI (66577) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (67177) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (67937) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (67937) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87606}}[0m
+[0;32mI (67937) btc_wifi_heartbeat: Preço BTC/USD = 87606.00[0m
+[0;32m[0;32mI (87997) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m[0m
+[0;32mI (88627) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (89377) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (89387) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87606}}[0m
+[0;32mI (89387) btc_wifi_heartbeat: Preço BTC/USD = 87606.00[0m
+[0;32mI (109437) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (110047) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (110797) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (110797) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87606}}[0m
+[0;32mI (110797) btc_wifi_heartbeat: Preço BTC/USD = 87606.00[0m
+[0;32mI (130857) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (131457) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (132197) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (132197) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87595}}[0m
+[0;32mI (132207) btc_wifi_heartbeat: Preço BTC/USD = 87595.00[0m
+[0;32mI (152257) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (152867) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (153627) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (153627) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87595}}[0m
+[0;32mI (153627) btc_wifi_heartbeat: Preço BTC/USD = 87595.00[0m
+[0;32mI (173687) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (174287) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (175037) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (175037) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87595}}[0m
+[0;32mI (175037) btc_wifi_heartbeat: Preço BTC/USD = 87595.00[0m
+[0;32mI (195097) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (195717) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (196487) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (196487) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87563}}[0m
+[0;32mI (196487) btc_wifi_heartbeat: Preço BTC/USD = 87563.00[0m
+[0;32mI (216547) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (217157) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (217917) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (217917) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87563}}[0m
+[0;32mI (217917) btc_wifi_heartbeat: Preço BTC/USD = 87563.00[0m
+[0;32mI (237977) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (238747) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (239507) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (239507) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87563}}[0m
+[0;32mI (239507) btc_wifi_heartbeat: Preço BTC/USD = 87563.00[0m
+[0;32mI (259567) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (260167) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (260917) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (260917) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87559}}[0m
+[0;32mI (260927) btc_wifi_heartbeat: Preço BTC/USD = 87559.00[0m
+[0;32mI (280977) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (281587) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (282347) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (282357) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87559}}[0m
+[0;32mI (282357) btc_wifi_heartbeat: Preço BTC/USD = 87559.00[0m
+[0;32mI (302407) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (303007) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (303757) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (303757) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87559}}[0m
+[0;32mI (303757) btc_wifi_heartbeat: Preço BTC/USD = 87559.00[0m
+[0;32mI (323807) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (324427) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (325187) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (325187) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87549}}[0m
+[0;32mI (325187) btc_wifi_heartbeat: Preço BTC/USD = 87549.00[0m
+[0;32mI (345247) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (345857) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (346597) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (346597) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87549}}[0m
+[0;32mI (346607) btc_wifi_heartbeat: Preço BTC/USD = 87549.00[0m
+[0;32mI (366657) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (367267) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (368037) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (368037) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87548}}[0m
+[0;32mI (368047) btc_wifi_heartbeat: Preço BTC/USD = 87548.00[0m
+[0;32mI (388097) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (388697) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (389447) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (389447) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87548}}[0m
+[0;32mI (389447) btc_wifi_heartbeat: Preço BTC/USD = 87548.00[0m
+[0;32mI (409507) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (410107) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (410877) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (410877) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87548}}[0m
+[0;32mI (410887) btc_wifi_heartbeat: Preço BTC/USD = 87548.00[0m
+[0;32mI (430937) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (431537) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (432297) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (432297) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87547}}[0m
+[0;32mI (432297) btc_wifi_heartbeat: Preço BTC/USD = 87547.00[0m
+[0;32mI (452347) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (452957) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (453707) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (453707) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87547}}[0m
+[0;32mI (453707) btc_wifi_heartbeat: Preço BTC/USD = 87547.00[0m
+[0;32mI (473767) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (474367) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (475117) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (475117) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87547}}[0m
+[0;32mI (475117) btc_wifi_heartbeat: Preço BTC/USD = 87547.00[0m
+[0;32mI (495167) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (495767) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (496537) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (496537) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87544}}[0m
+[0;32mI (496537) btc_wifi_heartbeat: Preço BTC/USD = 87544.00[0m
+[0;32mI (516597) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (517197) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (517947) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (517947) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87544}}[0m
+[0;32mI (517947) btc_wifi_heartbeat: Preço BTC/USD = 87544.00[0m
+[0;32mI (538007) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (538617) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (539367) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (539367) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87544}}[0m
+[0;32mI (539377) btc_wifi_heartbeat: Preço BTC/USD = 87544.00[0m
+[0;32mI (559427) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (560047) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (560787) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (560787) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87543}}[0m
+[0;32mI (560797) btc_wifi_heartbeat: Preço BTC/USD = 87543.00[0m
+[0;32mI (580847) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (581447) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (582197) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (582197) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87543}}[0m
+[0;32mI (582197) btc_wifi_heartbeat: Preço BTC/USD = 87543.00[0m
+[0;32mI (602257) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (602857) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (603617) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (603617) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87543}}[0m
+[0;32mI (603617) btc_wifi_heartbeat: Preço BTC/USD = 87543.00[0m
+[0;32mI (623667) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (624277) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (625017) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (625017) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87529}}[0m
+[0;32mI (625027) btc_wifi_heartbeat: Preço BTC/USD = 87529.00[0m
+[0;32mI (645077) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (645687) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (646437) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (646437) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87529}}[0m
+[0;32mI (646437) btc_wifi_heartbeat: Preço BTC/USD = 87529.00[0m
+[0;32mI (666497) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (667097) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (667857) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (667857) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87508}}[0m
+[0;32mI (667857) btc_wifi_heartbeat: Preço BTC/USD = 87508.00[0m
+[0;32mI (687917) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (688537) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (689287) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (689287) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87508}}[0m
+[0;32mI (689287) btc_wifi_heartbeat: Preço BTC/USD = 87508.00[0m
+[0;32mI (709347) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (709947) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (710697) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (710697) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87508}}[0m
+[0;32mI (710697) btc_wifi_heartbeat: Preço BTC/USD = 87508.00[0m
+[0;32mI (730757) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (731367) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (732117) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (732117) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87519}}[0m
+[0;32mI (732117) btc_wifi_heartbeat: Preço BTC/USD = 87519.00[0m
+[0;32mI (752177) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (752827) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (753587) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (753587) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87519}}[0m
+[0;32mI (753587) btc_wifi_heartbeat: Preço BTC/USD = 87519.00[0m
+[0;32mI (773637) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (774237) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (774987) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (774987) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87519}}[0m
+[0;32mI (774987) btc_wifi_heartbeat: Preço BTC/USD = 87519.00[0m
+[0;32mI (795047) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (795647) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (796387) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (796397) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87526}}[0m
+[0;32mI (796397) btc_wifi_heartbeat: Preço BTC/USD = 87526.00[0m
+[0;32mI (816447) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (817057) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (817827) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (817827) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87526}}[0m
+[0;32mI (817827) btc_wifi_heartbeat: Preço BTC/USD = 87526.00[0m
+[0;32mI (837877) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (838507) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (839267) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (839267) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87526}}[0m
+[0;32mI (839277) btc_wifi_heartbeat: Preço BTC/USD = 87526.00[0m
+[0;32mI (859327) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (859927) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (860677) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (860677) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87537}}[0m
+[0;32mI (860677) btc_wifi_heartbeat: Preço BTC/USD = 87537.00[0m
+[0;32mI (880737) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (881337) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (882107) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (882107) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87537}}[0m
+[0;32mI (882107) btc_wifi_heartbeat: Preço BTC/USD = 87537.00[0m
+[0;32mI (902167) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (902767) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (903517) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (903517) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87537}}[0m
+[0;32mI (903527) btc_wifi_heartbeat: Preço BTC/USD = 87537.00[0m
+[0;32mI (923577) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (924207) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (924957) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (924957) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87539}}[0m
+[0;32mI (924957) btc_wifi_heartbeat: Preço BTC/USD = 87539.00[0m
+[0;32mI (945017) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (945627) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (946367) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (946367) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87539}}[0m
+[0;32mI (946367) btc_wifi_heartbeat: Preço BTC/USD = 87539.00[0m
+[0;32mI (966427) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (967057) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (967807) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (967817) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87540}}[0m
+[0;32mI (967817) btc_wifi_heartbeat: Preço BTC/USD = 87540.00[0m
+[0;32mI (987867) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (988477) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (989227) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (989227) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87540}}[0m
+[0;32mI (989227) btc_wifi_heartbeat: Preço BTC/USD = 87540.00[0m
+[0;32mI (1009287) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1009887) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1010647) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1010647) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87540}}[0m
+[0;32mI (1010647) btc_wifi_heartbeat: Preço BTC/USD = 87540.00[0m
+[0;32mI (1030697) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1031307) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1032047) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1032047) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87559}}[0m
+[0;32mI (1032057) btc_wifi_heartbeat: Preço BTC/USD = 87559.00[0m
+[0;32mI (1052107) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1052707) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1053477) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1053477) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87559}}[0m
+[0;32mI (1053477) btc_wifi_heartbeat: Preço BTC/USD = 87559.00[0m
+[0;32mI (1073527) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1074127) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1074907) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1074907) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87559}}[0m
+[0;32mI (1074907) btc_wifi_heartbeat: Preço BTC/USD = 87559.00[0m
+[0;32mI (1094967) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1095577) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1096347) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1096347) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87573}}[0m
+[0;32mI (1096347) btc_wifi_heartbeat: Preço BTC/USD = 87573.00[0m
+[0;32mI (1116407) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1117007) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1117767) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1117767) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87573}}[0m
+[0;32mI (1117767) btc_wifi_heartbeat: Preço BTC/USD = 87573.00[0m
+[0;32mI (1137827) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1138457) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1139197) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1139197) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87573}}[0m
+[0;32mI (1139207) btc_wifi_heartbeat: Preço BTC/USD = 87573.00[0m
+[0;32mI (1159257) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1159887) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1160637) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1160637) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87574}}[0m
+[0;32mI (1160647) btc_wifi_heartbeat: Preço BTC/USD = 87574.00[0m
+[0;32mI (1180697) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1181307) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1182057) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1182057) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87574}}[0m
+[0;32mI (1182057) btc_wifi_heartbeat: Preço BTC/USD = 87574.00[0m
+[0;32mI (1202107) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1202707) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1203457) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1203457) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87574}}[0m
+[0;32mI (1203457) btc_wifi_heartbeat: Preço BTC/USD = 87574.00[0m
+[0;32mI (1223517) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1224147) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1224917) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1224917) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87573}}[0m
+[0;32mI (1224917) btc_wifi_heartbeat: Preço BTC/USD = 87573.00[0m
+[0;32mI (1244977) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1245577) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1246347) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1246347) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87573}}[0m
+[0;32mI (1246357) btc_wifi_heartbeat: Preço BTC/USD = 87573.00[0m
+[0;32mI (1266407) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1267007) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1267757) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1267757) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87556}}[0m
+[0;32mI (1267757) btc_wifi_heartbeat: Preço BTC/USD = 87556.00[0m
+[0;32mI (1287817) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1288427) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1289187) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1289187) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87556}}[0m
+[0;32mI (1289187) btc_wifi_heartbeat: Preço BTC/USD = 87556.00[0m
+[0;32mI (1309247) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1309867) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1310617) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1310617) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87556}}[0m
+[0;32mI (1310617) btc_wifi_heartbeat: Preço BTC/USD = 87556.00[0m
+[0;32mI (1330677) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1331277) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1332047) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1332047) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87553}}[0m
+[0;32mI (1332047) btc_wifi_heartbeat: Preço BTC/USD = 87553.00[0m
+[0;32mI (1352107) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1352707) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1353457) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1353457) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87553}}[0m
+[0;32mI (1353457) btc_wifi_heartbeat: Preço BTC/USD = 87553.00[0m
+[0;32mI (1373517) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1374117) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1374867) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1374867) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87553}}[0m
+[0;32mI (1374877) btc_wifi_heartbeat: Preço BTC/USD = 87553.00[0m
+[0;32mI (1394927) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1395537) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1396297) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1396297) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87546}}[0m
+[0;32mI (1396297) btc_wifi_heartbeat: Preço BTC/USD = 87546.00[0m
+[0;32mI (1416357) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1416957) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1417717) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1417717) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87546}}[0m
+[0;32mI (1417717) btc_wifi_heartbeat: Preço BTC/USD = 87546.00[0m
+[0;32mI (1437777) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1438377) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1439137) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1439137) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87546}}[0m
+[0;32mI (1439137) btc_wifi_heartbeat: Preço BTC/USD = 87546.00[0m
+[0;32mI (1459187) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1459787) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1460547) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1460547) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87545}}[0m
+[0;32mI (1460547) btc_wifi_heartbeat: Preço BTC/USD = 87545.00[0m
+[0;32mI (1480607) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1481397) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1482147) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1482147) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87545}}[0m
+[0;32mI (1482157) btc_wifi_heartbeat: Preço BTC/USD = 87545.00[0m
+[0;32mI (1502207) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1502807) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1503557) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1503557) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87545}}[0m
+[0;32mI (1503567) btc_wifi_heartbeat: Preço BTC/USD = 87545.00[0m
+[0;32mI (1523617) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1524227) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1524987) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1524987) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87541}}[0m
+[0;32mI (1524987) btc_wifi_heartbeat: Preço BTC/USD = 87541.00[0m
+[0;32mI (1545047) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1545647) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1546427) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1546427) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87541}}[0m
+[0;32mI (1546427) btc_wifi_heartbeat: Preço BTC/USD = 87541.00[0m
+[0;32mI (1566477) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1567087) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1568057) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1568057) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87542}}[0m
+[0;32mI (1568057) btc_wifi_heartbeat: Preço BTC/USD = 87542.00[0m
+[0;32mI (1588107) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1588707) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1589467) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1589467) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87542}}[0m
+[0;32mI (1589467) btc_wifi_heartbeat: Preço BTC/USD = 87542.00[0m
+[0;32mI (1609517) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1610117) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1610887) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1610887) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87542}}[0m
+[0;32mI (1610887) btc_wifi_heartbeat: Preço BTC/USD = 87542.00[0m
+[0;32mI (1630947) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1631547) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1632297) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1632297) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87541}}[0m
+[0;32mI (1632307) btc_wifi_heartbeat: Preço BTC/USD = 87541.00[0m
+[0;32mI (1652357) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1652987) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1653737) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1653737) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87541}}[0m
+[0;32mI (1653737) btc_wifi_heartbeat: Preço BTC/USD = 87541.00[0m
+[0;32mI (1673797) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1674417) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1675197) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1675197) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87541}}[0m
+[0;32mI (1675197) btc_wifi_heartbeat: Preço BTC/USD = 87541.00[0m
+[0;32mI (1695247) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1695847) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1696597) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1696597) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87542}}[0m
+[0;32mI (1696597) btc_wifi_heartbeat: Preço BTC/USD = 87542.00[0m
+[0;32mI (1716647) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1717247) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1718007) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1718007) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87542}}[0m
+[0;32mI (1718007) btc_wifi_heartbeat: Preço BTC/USD = 87542.00[0m
+[0;32mI (1738067) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1738687) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1739457) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1739457) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87542}}[0m
+[0;32mI (1739467) btc_wifi_heartbeat: Preço BTC/USD = 87542.00[0m
+[0;32mI (1759517) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1760117) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1760867) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1760867) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87558}}[0m
+[0;32mI (1760877) btc_wifi_heartbeat: Preço BTC/USD = 87558.00[0m
+[0;32mI (1780927) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1781747) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1782497) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1782497) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87558}}[0m
+[0;32mI (1782507) btc_wifi_heartbeat: Preço BTC/USD = 87558.00[0m
+[0;32mI (1802557) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1803157) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1803917) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1803917) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87558}}[0m
+[0;32mI (1803917) btc_wifi_heartbeat: Preço BTC/USD = 87558.00[0m
+[0;32mI (1823967) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1824567) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1825317) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1825317) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (1825327) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (1845377) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1845987) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1846727) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1846737) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (1846737) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (1866787) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1867407) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1868397) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1868397) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (1868407) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (1888457) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1889057) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1889807) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1889807) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (1889817) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (1909867) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1910467) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1911217) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1911227) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (1911227) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (1931277) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1931877) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1932627) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1932627) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87564}}[0m
+[0;32mI (1932637) btc_wifi_heartbeat: Preço BTC/USD = 87564.00[0m
+[0;32mI (1952687) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1953287) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1954047) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1954047) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87564}}[0m
+[0;32mI (1954047) btc_wifi_heartbeat: Preço BTC/USD = 87564.00[0m
+[0;32mI (1974107) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1974707) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1975457) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1975457) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87564}}[0m
+[0;32mI (1975457) btc_wifi_heartbeat: Preço BTC/USD = 87564.00[0m
+[0;32mI (1995507) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (1996107) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1996857) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (1996857) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87558}}[0m
+[0;32mI (1996857) btc_wifi_heartbeat: Preço BTC/USD = 87558.00[0m
+[0;32mI (2016917) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2017517) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2018277) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2018277) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87558}}[0m
+[0;32mI (2018287) btc_wifi_heartbeat: Preço BTC/USD = 87558.00[0m
+[0;32mI (2038337) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2038937) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2039677) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2039677) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87558}}[0m
+[0;32mI (2039687) btc_wifi_heartbeat: Preço BTC/USD = 87558.00[0m
+[0;32mI (2059737) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2060337) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2061087) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2061087) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87555}}[0m
+[0;32mI (2061087) btc_wifi_heartbeat: Preço BTC/USD = 87555.00[0m
+[0;32mI (2081147) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2081767) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2082517) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2082517) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87555}}[0m
+[0;32mI (2082527) btc_wifi_heartbeat: Preço BTC/USD = 87555.00[0m
+[0;32mI (2102577) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2103177) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2103927) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2103927) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87555}}[0m
+[0;32mI (2103927) btc_wifi_heartbeat: Preço BTC/USD = 87555.00[0m
+[0;32mI (2123977) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2124577) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2125337) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2125337) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87562}}[0m
+[0;32mI (2125337) btc_wifi_heartbeat: Preço BTC/USD = 87562.00[0m
+[0;32mI (2145397) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2145997) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2146747) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2146747) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87562}}[0m
+[0;32mI (2146747) btc_wifi_heartbeat: Preço BTC/USD = 87562.00[0m
+[0;32mI (2166807) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2167407) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2168157) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2168157) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (2168157) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (2188217) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2188817) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2189567) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2189567) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (2189577) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (2209627) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2210227) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2210987) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2210987) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (2210987) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (2231047) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2231657) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2232417) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2232417) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (2232417) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (2252477) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2253097) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2253857) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2253867) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (2253867) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (2273917) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2274517) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2275267) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2275267) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87561}}[0m
+[0;32mI (2275267) btc_wifi_heartbeat: Preço BTC/USD = 87561.00[0m
+[0;32mI (2295327) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2295927) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2296677) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2296677) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87567}}[0m
+[0;32mI (2296687) btc_wifi_heartbeat: Preço BTC/USD = 87567.00[0m
+[0;32mI (2316737) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2317337) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2318097) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2318097) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87567}}[0m
+[0;32mI (2318097) btc_wifi_heartbeat: Preço BTC/USD = 87567.00[0m
+[0;32mI (2338157) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2338767) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2339517) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2339517) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87567}}[0m
+[0;32mI (2339527) btc_wifi_heartbeat: Preço BTC/USD = 87567.00[0m
+[0;32mI (2359577) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2360177) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2360927) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2360927) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87569}}[0m
+[0;32mI (2360937) btc_wifi_heartbeat: Preço BTC/USD = 87569.00[0m
+[0;32mI (2380987) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2381587) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2382337) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2382337) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87569}}[0m
+[0;32mI (2382347) btc_wifi_heartbeat: Preço BTC/USD = 87569.00[0m
+[0;32mI (2402397) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2403247) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2404007) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2404007) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87569}}[0m
+[0;32mI (2404017) btc_wifi_heartbeat: Preço BTC/USD = 87569.00[0m
+[0;32mI (2424067) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2424667) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2425427) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2425427) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87572}}[0m
+[0;32mI (2425437) btc_wifi_heartbeat: Preço BTC/USD = 87572.00[0m
+[0;32mI (2445487) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2446087) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2446827) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2446827) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87572}}[0m
+[0;32mI (2446827) btc_wifi_heartbeat: Preço BTC/USD = 87572.00[0m
+[0;32mI (2466887) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2467507) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2468257) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2468257) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87570}}[0m
+[0;32mI (2468257) btc_wifi_heartbeat: Preço BTC/USD = 87570.00[0m
+[0;32mI (2488307) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2488907) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2489657) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2489657) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87570}}[0m
+[0;32mI (2489657) btc_wifi_heartbeat: Preço BTC/USD = 87570.00[0m
+[0;32mI (2509717) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2510337) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2511107) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2511117) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87570}}[0m
+[0;32mI (2511117) btc_wifi_heartbeat: Preço BTC/USD = 87570.00[0m
+[0;32mI (2531167) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2531777) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2532537) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2532537) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87568}}[0m
+[0;32mI (2532537) btc_wifi_heartbeat: Preço BTC/USD = 87568.00[0m
+[0;32mI (2552597) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2553197) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2553947) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2553947) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87568}}[0m
+[0;32mI (2553957) btc_wifi_heartbeat: Preço BTC/USD = 87568.00[0m
+[0;32mI (2574007) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2574617) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2575387) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2575387) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87568}}[0m
+[0;32mI (2575387) btc_wifi_heartbeat: Preço BTC/USD = 87568.00[0m
+[0;32mI (2595437) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2596047) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2596797) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2596797) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87569}}[0m
+[0;32mI (2596797) btc_wifi_heartbeat: Preço BTC/USD = 87569.00[0m
+[0;32mI (2616857) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2617467) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2618227) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2618227) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87569}}[0m
+[0;32mI (2618227) btc_wifi_heartbeat: Preço BTC/USD = 87569.00[0m
+[0;32mI (2638277) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2638877) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2639627) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2639627) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87569}}[0m
+[0;32mI (2639627) btc_wifi_heartbeat: Preço BTC/USD = 87569.00[0m
+[0;32mI (2659687) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2660297) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2661047) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2661047) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87566}}[0m
+[0;32mI (2661047) btc_wifi_heartbeat: Preço BTC/USD = 87566.00[0m
+[0;32mI (2681107) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2681717) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2682477) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2682477) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87566}}[0m
+[0;32mI (2682487) btc_wifi_heartbeat: Preço BTC/USD = 87566.00[0m
+[0;32mI (2702537) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2703377) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2704137) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2704137) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87566}}[0m
+[0;32mI (2704137) btc_wifi_heartbeat: Preço BTC/USD = 87566.00[0m
+[0;32mI (2724197) btc_wifi_heartbeat: Fazendo requisição HTTP para preço do BTC...[0m
+[0;32mI (2724797) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (2725547) btc_wifi_heartbeat: HTTP GET status = 200[0m
+[0;32mI (2725547) btc_wifi_heartbeat: Resposta bruta: {"bitcoin":{"usd":87566}}[0m
+[0;32mI (2725547) btc_wifi_heartbeat: Preço BTC/USD = 87566.00[0m

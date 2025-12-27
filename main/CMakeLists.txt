@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS 
+        "main.c"
+        "u8g2_esp32_hal.c"
+    INCLUDE_DIRS 
+        "."
+    REQUIRES
+        u8g2
+        driver
+    PRIV_REQUIRES
+        esp_wifi
+        nvs_flash
+        esp_http_client
+        json
+        mbedtls
+    )
