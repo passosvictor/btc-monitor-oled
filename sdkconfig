@@ -371,6 +371,13 @@ CONFIG_PARTITION_TABLE_MD5=y
 # end of Partition Table
 
 #
+# Wi-Fi Configuration
+#
+CONFIG_WIFI_SSID="BEATRIZ"
+CONFIG_WIFI_PASSWORD="5161651616"
+# end of Wi-Fi Configuration
+
+#
 # Compiler options
 #
 CONFIG_COMPILER_OPTIMIZATION_DEBUG=y
